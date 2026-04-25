@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silkya — Premium Saree Collection</title>
+    <meta name="description" content="Silkya offers premium handcrafted sarees for weddings, functions, and everyday elegance. Order directly via WhatsApp.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">Silkya</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+                    <span class="theme-icon">🎨</span>
+                </button>
+                <a href="https://wa.me/919940417366?text=Hi%20Silkya%21%20I%27m%20interested%20in%20your%20saree%20collection." class="wa-btn" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    WhatsApp
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="subtitle">Premium Saree Collection</p>
+                <h1>Elegance in Every Drape</h1>
+                <p class="hero-desc">Handpicked sarees for weddings, celebrations, and everyday grace. Order seamlessly via WhatsApp.</p>
+                <div class="hero-actions">
+                    <a href="#collection" class="btn primary">View Collection</a>
+                    <a href="https://wa.me/919940417366?text=Hi%21%20I%27d%20like%20to%20browse%20your%20saree%20collection." class="btn outline" target="_blank" rel="noopener">Order on WhatsApp</a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="images/media__1777131303506.png" alt="Traditional Saree">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+        <div class="container">
+            <div class="sec-head">
+                <h2>Shop by Occasion</h2>
+                <p>Find the perfect saree for every moment</p>
+            </div>
+            <div class="cat-grid">
+                <button class="cat-item" data-cat="wedding">
+                    <img src="images/media__1777131303506.png" alt="Wedding Sarees">
+                    <span>Wedding</span>
+                </button>
+                <button class="cat-item" data-cat="functions">
+                    <img src="images/media__1777131297764.png" alt="Function Sarees">
+                    <span>Functions</span>
+                </button>
+                <button class="cat-item" data-cat="birthday">
+                    <img src="images/media__1777131267980.png" alt="Birthday Sarees">
+                    <span>Birthday</span>
+                </button>
+                <button class="cat-item" data-cat="half-saree">
+                    <img src="images/media__1777131324037.png" alt="Half Sarees">
+                    <span>Half Saree</span>
+                </button>
+                <button class="cat-item" data-cat="normal">
+                    <img src="images/media__1777131301641.png" alt="Everyday Sarees">
+                    <span>Everyday</span>
+                </button>
+                <button class="cat-item" data-cat="all">
+                    <img src="images/media__1777131267980.png" alt="All Sarees">
+                    <span>Full Collection</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection -->
+    <section id="collection">
+        <div class="container">
+            <div class="sec-head">
+                <h2>Our Collection</h2>
+                <p>Curated designs that speak elegance</p>
+            </div>
+            <div class="filters" id="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="wedding">Wedding</button>
+                <button class="filter" data-filter="functions">Functions</button>
+                <button class="filter" data-filter="birthday">Birthday</button>
+                <button class="filter" data-filter="half-saree">Half Saree</button>
+                <button class="filter" data-filter="normal">Everyday</button>
+            </div>
+            <div class="products" id="products">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+        <div class="container">
+            <div class="sec-head">
+                <h2>What Customers Say</h2>
+                <p>Real stories from our happy customers</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review">
+                    <div class="stars">★★★★★</div>
+                    <p>"The maroon silk saree I ordered for my wedding reception was absolutely stunning. The quality exceeded all expectations and WhatsApp ordering was incredibly convenient."</p>
+                    <div class="reviewer">
+                        <strong>Priya Sharma</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+                <div class="review">
+                    <div class="stars">★★★★★</div>
+                    <p>"Bought a half saree for my sister's birthday — she was thrilled! The fabric quality is premium and the colors are exactly as shown. Will order again."</p>
+                    <div class="reviewer">
+                        <strong>Anjali Reddy</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+                <div class="review">
+                    <div class="stars">★★★★☆</div>
+                    <p>"Beautiful everyday cotton saree. Very breathable, comfortable, and the colors haven't faded after multiple washes. Great value for the price."</p>
+                    <div class="reviewer">
+                        <strong>Meera Patel</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div>
+                <h3 class="logo">Silkya</h3>
+                <p>Curating the finest sarees for your special moments since 2020.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#collection">Collection</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+            <div>
+                <h4>Get in Touch</h4>
+                <p>hello@silkya.com</p>
+                <p>+91 99404 17366</p>
+                <a href="https://wa.me/919940417366" class="wa-btn outline" target="_blank" rel="noopener">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Silkya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-grid" id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Order Form Modal -->
+    <div class="order-overlay" id="order-modal">
+        <div class="order-modal">
+            <button class="order-close" id="order-close">&times;</button>
+            
+            <!-- Progress Steps -->
+            <div class="order-steps">
+                <div class="step active" data-step="1">
+                    <div class="step-dot">1</div>
+                    <span>Product</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="2">
+                    <div class="step-dot">2</div>
+                    <span>Details</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="3">
+                    <div class="step-dot">3</div>
+                    <span>Address</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="4">
+                    <div class="step-dot">4</div>
+                    <span>Confirm</span>
+                </div>
+            </div>
+
+            <!-- Step 1: Product Summary -->
+            <div class="order-page active" id="order-step-1">
+                <div class="order-product-card" id="order-product-summary"></div>
+                <div class="order-quantity">
+                    <label>Quantity</label>
+                    <div class="qty-control">
+                        <button class="qty-btn" id="qty-minus">−</button>
+                        <input type="number" id="order-qty" value="1" min="1" max="10" readonly>
+                        <button class="qty-btn" id="qty-plus">+</button>
+                    </div>
+                </div>
+                <div class="order-total">
+                    <span>Total</span>
+                    <strong id="order-total-price">₹0</strong>
+                </div>
+                <button class="order-next-btn" onclick="goToStep(2)">Continue to Details →</button>
+            </div>
+
+            <!-- Step 2: Customer Details -->
+            <div class="order-page" id="order-step-2">
+                <h3>Your Details</h3>
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label for="cust-name">Full Name *</label>
+                        <input type="text" id="cust-name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-phone">Phone Number *</label>
+                        <div class="phone-input">
+                            <span class="phone-prefix">+91</span>
+                            <input type="tel" id="cust-phone" placeholder="98765 43210" maxlength="10" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-email">Email (Optional)</label>
+                        <input type="email" id="cust-email" placeholder="you@email.com">
+                    </div>
+                </div>
+                <div class="order-nav">
+                    <button class="order-back-btn" onclick="goToStep(1)">← Back</button>
+                    <button class="order-next-btn" onclick="goToStep(3)">Continue to Address →</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Address & Location -->
+            <div class="order-page" id="order-step-3">
+                <h3>Delivery Address</h3>
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label for="cust-address">Street Address *</label>
+                        <input type="text" id="cust-address" placeholder="House No, Street, Landmark">
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-city">City *</label>
+                        <input type="text" id="cust-city" placeholder="Chennai">
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-state">State *</label>
+                        <select id="cust-state">
+                            <option value="">Select State</option>
+                            <option>Tamil Nadu</option>
+                            <option>Kerala</option>
+                            <option>Karnataka</option>
+                            <option>Andhra Pradesh</option>
+                            <option>Telangana</option>
+                            <option>Maharashtra</option>
+                            <option>Delhi</option>
+                            <option>Uttar Pradesh</option>
+                            <option>Gujarat</option>
+                            <option>Rajasthan</option>
+                            <option>West Bengal</option>
+                            <option>Bihar</option>
+                            <option>Madhya Pradesh</option>
+                            <option>Punjab</option>
+                            <option>Haryana</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cust-pincode">Pincode *</label>
+                        <input type="text" id="cust-pincode" placeholder="600001" maxlength="6">
+                    </div>
+                </div>
+
+                <!-- Google Maps Location -->
+                <div class="location-section">
+                    <label>📍 Share Your Location (Google Maps)</label>
+                    <p class="location-hint">Helps us deliver faster to your exact location</p>
+                    <button class="location-btn" id="get-location-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="9"/></svg>
+                        Detect My Location
+                    </button>
+                    <div class="location-result" id="location-result" style="display:none;">
+                        <div class="location-info">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+                            <span id="location-text">Location detected</span>
+                        </div>
+                        <a id="location-map-link" href="#" target="_blank" class="map-link">View on Google Maps ↗</a>
+                    </div>
+                </div>
+
+                <div class="order-nav">
+                    <button class="order-back-btn" onclick="goToStep(2)">← Back</button>
+                    <button class="order-next-btn" onclick="goToStep(4)">Review Order →</button>
+                </div>
+            </div>
+
+            <!-- Step 4: Review & Confirm -->
+            <div class="order-page" id="order-step-4">
+                <h3>Review Your Order</h3>
+                <div class="review-card" id="order-review"></div>
+
+                <div class="form-group full" style="margin-top:1rem;">
+                    <label for="order-notes">Order Notes (Optional)</label>
+                    <textarea id="order-notes" rows="2" placeholder="Any special instructions? (e.g., gift wrapping, preferred color shade)"></textarea>
+                </div>
+
+                <div class="payment-section">
+                    <label>Payment Preference</label>
+                    <div class="payment-options">
+                        <label class="pay-option active">
+                            <input type="radio" name="payment" value="COD" checked>
+                            <div class="pay-card">
+                                <span class="pay-icon">💰</span>
+                                <span>Cash on Delivery</span>
+                            </div>
+                        </label>
+                        <label class="pay-option">
+                            <input type="radio" name="payment" value="Online">
+                            <div class="pay-card">
+                                <span class="pay-icon">📱</span>
+                                <span>Online Payment</span>
+                            </div>
+                        </label>
+                    </div>
+                    <!-- UPI Info (shown when Online selected) -->
+                    <div class="upi-info" id="upi-info" style="display:none;">
+                        <div class="upi-box">
+                            <div class="upi-header">
+                                <span class="upi-badge">UPI</span>
+                                <span>Pay via any UPI app</span>
+                            </div>
+                            <div class="upi-id-row">
+                                <span class="upi-label">UPI ID</span>
+                                <strong class="upi-id" id="upi-id-text">silkya@ybl</strong>
+                                <button class="upi-copy" id="copy-upi" title="Copy UPI ID">📋</button>
+                            </div>
+                            <p class="upi-note">💡 Pay and share the payment screenshot on WhatsApp for verification. This is <strong>not compulsory</strong> at this step — you can pay later too.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-nav">
+                    <button class="order-back-btn" onclick="goToStep(3)">← Back</button>
+                    <button class="order-submit-btn" id="submit-order">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                        Place Order via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
